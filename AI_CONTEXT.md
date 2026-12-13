@@ -76,6 +76,7 @@ Current brand identity:
 
 Current active product names and image assets:
 
+- Sandy Cheeks: `assets/soap-sandy_cheeks.jpg`
 - Freshwater Rapids: `assets/soap-freshwater_rapids.jpg`
 - Bay Rum: `assets/soap-bay_rum.jpg`
 - Beach Bum: `assets/soap-beach_bum.jpg`
@@ -89,8 +90,9 @@ Current active product names and image assets:
 - Sea Salt Bloom: `assets/soap-sea_salt_bloom.jpg`
 - Timber: `assets/soap-timber.jpg`
 
-Current active product descriptions on `products.html`:
+Current active product descriptions in the shared catalog for `products.html` and `soap-menu.html`:
 
+- Sandy Cheeks: "Salty sea spray, bright mandarin, and soft jasmine over sun-warmed sand."
 - Freshwater Rapids: "Fresh water, crisp air, and citrus for a clean, waterfall-bright bar."
 - Bay Rum: "Warm rum, citrus, jasmine, and hearty spice with a classic aftershave feel."
 - Beach Bum: "Sea spray and salt drift into jasmine, mandarin, and warm sand."
@@ -183,6 +185,7 @@ Current asset folder:
 - `assets/soap-horseshoe_melon.jpg`
 - `assets/soap-just_soap.jpg`
 - `assets/soap-sage_and_sunlight.jpg`
+- `assets/soap-sandy_cheeks.jpg`
 - `assets/soap-sea_salt_bloom.jpg`
 - `assets/soap-timber.jpg`
 - `assets/soap_oat_milk_and_honey.jpg`
@@ -216,3 +219,5 @@ Useful future cleanup tasks, if requested:
 - Consider extracting shared header/footer/mobile-menu markup only if the project adopts a build step or template system.
 - Decide whether to delete, revive, or ignore inactive `styles.css` and `app.js`.
 - Add a simple contact/order form only after deciding on mailto, Netlify Forms, Formspree, or another static form service.
+
+Sandy Cheeks is listed in stock at $10 on both catalog pages. Its description is based on Wholesale Supplies Plus Beach Fragrance Oil 88 (sea spray, salt, jasmine, mandarin, warm sand): https://www.wholesalesuppliesplus.com/products/beach-fragrance-oil-88

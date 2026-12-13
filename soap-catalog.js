@@ -2,6 +2,13 @@
 // Edit product details here so both pages stay in sync.
 const SOAP_PRODUCTS = [
   {
+    "name": "Sandy Cheeks",
+    "image": "assets/soap-sandy_cheeks.jpg",
+    "alt": "Sandy Cheeks soap",
+    "description": "Salty sea spray, bright mandarin, and soft jasmine over sun-warmed sand.",
+    "price": "$10"
+  },
+  {
     "name": "Freshwater Rapids",
     "image": "assets/soap-freshwater_rapids.jpg",
     "alt": "Freshwater Rapids soap",
