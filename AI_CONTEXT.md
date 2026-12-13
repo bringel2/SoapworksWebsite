@@ -231,3 +231,5 @@ Harvest Cider and Mistletoe Musk are listed in stock at $10 on both catalog page
 - Harvest Cider: "Warm apple cider and cinnamon with sugared donuts, vanilla, and a touch of tonka." Source: https://midwestfragranceco.com/products/apple-cider-donut-fragrance-oil
 - Mistletoe Musk: "Fresh pine needles and white birch with bright citrus, cedarwood, and warm tonka." Based on the user's pine needle blend and https://midwestfragranceco.com/products/cracklin-birch-fragrance-oil. No actual musk or mistletoe notes were inferred from the product name.
 - Both new image files are present and their catalog paths are verified.
+
+The browse-only `soap-menu.html` displays this muted note directly below "Our Soaps": "Seasonal and limited-edition soaps may also be available beyond this menu."
