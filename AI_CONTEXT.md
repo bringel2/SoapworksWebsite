@@ -60,7 +60,7 @@ Each active HTML page contains a small inline script:
 - Toggles the Tailwind `hidden` class on the mobile menu.
 - Updates `aria-expanded`.
 
-`soap-catalog.js` contains the shared `SOAP_PRODUCTS` data and configurable `OUT_OF_STOCK_PRODUCTS` array. Edit these to update both `products.html` and `soap-menu.html`. Matching normalizes casing and whitespace. Both pages retain prices, lightly mute sold-out cards, and show an `Out of stock` pill with a muted amber background, amber border, and dark brown semibold text below the product details so it cannot overlap descriptions. In-stock cards have no availability label. The products page retains Buy and Email us actions; out-of-stock Buy actions become disabled text with matching amber and brown colors. The menu has no actions or links. Current out-of-stock entries are `Bourbon Wood`, `Calacatta`, and `Oat Milk & Honey`. Home featured products remain separate static markup.
+`soap-catalog.js` contains the shared `SOAP_PRODUCTS` data and configurable `OUT_OF_STOCK_PRODUCTS` array. Edit these to update both `products.html` and `soap-menu.html`. Matching normalizes casing and whitespace. Both pages retain prices, lightly mute sold-out cards, and show an `Out of stock` pill with a muted amber background, amber border, and black semibold text below the product details so it cannot overlap descriptions. In-stock cards have no availability label. The products page retains Buy and Email us actions; out-of-stock Buy actions become disabled text with a matching amber background and black text. The menu has no actions or links. Current out-of-stock entries are `Bourbon Wood`, `Calacatta`, and `Oat Milk & Honey`. Home featured products remain separate static markup.
 
 There is no cart logic, no form submission logic, no checkout, no product detail routing, and no analytics in the active pages.
 
@@ -75,6 +75,9 @@ Current brand identity:
 - Price shown for every product and featured product: `$10`.
 
 Current active product names and image assets:
+
+- Harvest Cider: `assets/soap-harvest_cider.jpg`.
+- Mistletoe Musk: `assets/soap-mistletoe_musk.jpg`.
 
 - Sandy Cheeks: `assets/soap-sandy_cheeks.jpg`
 - Freshwater Rapids: `assets/soap-freshwater_rapids.jpg`
@@ -182,6 +185,8 @@ Current asset folder:
 - `assets/soap-calacatta.jpg`
 - `assets/soap-citrus_sun.jpg`
 - `assets/soap-freshwater_rapids.jpg`
+- `assets/soap-harvest_cider.jpg`
+- `assets/soap-mistletoe_musk.jpg`
 - `assets/soap-horseshoe_melon.jpg`
 - `assets/soap-just_soap.jpg`
 - `assets/soap-sage_and_sunlight.jpg`
@@ -221,3 +226,8 @@ Useful future cleanup tasks, if requested:
 - Add a simple contact/order form only after deciding on mailto, Netlify Forms, Formspree, or another static form service.
 
 Sandy Cheeks is listed in stock at $10 on both catalog pages. Its description is based on Wholesale Supplies Plus Beach Fragrance Oil 88 (sea spray, salt, jasmine, mandarin, warm sand): https://www.wholesalesuppliesplus.com/products/beach-fragrance-oil-88
+
+Harvest Cider and Mistletoe Musk are listed in stock at $10 on both catalog pages. Descriptions:
+- Harvest Cider: "Warm apple cider and cinnamon with sugared donuts, vanilla, and a touch of tonka." Source: https://midwestfragranceco.com/products/apple-cider-donut-fragrance-oil
+- Mistletoe Musk: "Fresh pine needles and white birch with bright citrus, cedarwood, and warm tonka." Based on the user's pine needle blend and https://midwestfragranceco.com/products/cracklin-birch-fragrance-oil. No actual musk or mistletoe notes were inferred from the product name.
+- Both new image files are present and their catalog paths are verified.
