@@ -110,12 +110,12 @@ const OUT_OF_STOCK_PRODUCTS = ['Bourbon Wood', 'Calacatta', 'Oat Milk & Honey'];
   grid.innerHTML = SOAP_PRODUCTS.map((product) => {
     const soldOut = outOfStock.has(normalize(product.name));
     const stockLabel = soldOut
-      ? '<p class="mt-3 inline-block rounded-full border border-zinc-300 bg-white px-3 py-1 text-xs font-medium text-zinc-600">Out of stock</p>'
+      ? '<p class="mt-3 inline-block rounded-full border border-amber-200 bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-900">Out of stock</p>'
       : '';
     const actions = menuOnly ? '' : `
       <div class="mt-4 flex gap-3">
         ${soldOut
-          ? '<span class="flex-1 cursor-not-allowed text-center px-4 py-2 rounded-xl bg-zinc-200 text-zinc-500 text-sm" aria-disabled="true">Out of stock</span>'
+          ? '<span class="flex-1 cursor-not-allowed text-center px-4 py-2 rounded-xl bg-amber-100 text-amber-900 text-sm font-medium" aria-disabled="true">Out of stock</span>'
           : '<a class="flex-1 text-center px-4 py-2 rounded-xl bg-zinc-900 text-white text-sm hover:bg-zinc-800" href="contact.html">Buy</a>'}
         <a class="px-4 py-2 rounded-xl border border-zinc-300 text-sm hover:bg-zinc-50" href="mailto:heartlandsoapworks.shop@gmail.com">Email us</a>
       </div>`;
