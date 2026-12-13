@@ -88,7 +88,7 @@ const SOAP_PRODUCTS = [
 ];
 
 // Add exact product names here to mark soaps out of stock on both pages.
-const OUT_OF_STOCK_PRODUCTS = ['Bourbon Wood', 'Calacatta', 'Citrus Sun'];
+const OUT_OF_STOCK_PRODUCTS = ['Bourbon Wood', 'Calacatta', 'Oat Milk & Honey'];
 
 (() => {
   const grid = document.querySelector('[data-soap-catalog]');

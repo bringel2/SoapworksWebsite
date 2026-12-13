@@ -60,7 +60,7 @@ Each active HTML page contains a small inline script:
 - Toggles the Tailwind `hidden` class on the mobile menu.
 - Updates `aria-expanded`.
 
-`soap-catalog.js` contains the shared `SOAP_PRODUCTS` data and configurable `OUT_OF_STOCK_PRODUCTS` array. Edit these to update both `products.html` and `soap-menu.html`. Matching normalizes casing and whitespace. Both pages retain prices, lightly mute sold-out cards, and show an `Out of stock` pill below the product details so it cannot overlap descriptions. In-stock cards have no availability label. The products page retains Buy and Email us actions; out-of-stock Buy actions become disabled text. The menu has no actions or links. Current out-of-stock entries are `Bourbon Wood`, `Calacatta`, and `Citrus Sun`. Home featured products remain separate static markup.
+`soap-catalog.js` contains the shared `SOAP_PRODUCTS` data and configurable `OUT_OF_STOCK_PRODUCTS` array. Edit these to update both `products.html` and `soap-menu.html`. Matching normalizes casing and whitespace. Both pages retain prices, lightly mute sold-out cards, and show an `Out of stock` pill below the product details so it cannot overlap descriptions. In-stock cards have no availability label. The products page retains Buy and Email us actions; out-of-stock Buy actions become disabled text. The menu has no actions or links. Current out-of-stock entries are `Bourbon Wood`, `Calacatta`, and `Oat Milk & Honey`. Home featured products remain separate static markup.
 
 There is no cart logic, no form submission logic, no checkout, no product detail routing, and no analytics in the active pages.
 
