@@ -20,6 +20,8 @@ The live site is currently implemented as standalone HTML pages using Tailwind C
 
 - `index.html`: Home page with header, hero banner, featured products, and contact CTA.
 - `products.html`: Product listing page with the full current soap collection.
+- `soap-menu.html`: Shareable browse-only soap menu with the same branding and responsive cards, a non-clickable logo, and no navigation, ordering controls, or outgoing links.
+- `soap-catalog.js`: Shared product details, prices, images, stock list, and card renderer for both catalog pages. No build step required; JavaScript is required to display the catalogs, with a noscript notice on each page.
 - `about.html`: About page with placeholder copy and brand/value sections.
 - `contact.html`: Contact/order page with email CTA, ordering instructions, social/store placeholders, location, and shipping time.
 
@@ -58,7 +60,7 @@ Each active HTML page contains a small inline script:
 - Toggles the Tailwind `hidden` class on the mobile menu.
 - Updates `aria-expanded`.
 
-`products.html` also contains a configurable `OUT_OF_STOCK_PRODUCTS` array near the bottom of the page. Add exact visible product names to that array, such as `'Bay Rum'`, to mark matching product cards out of stock. Product names that start with `//` are only comments and do not activate the out-of-stock state. The script normalizes name casing/spacing, replaces the price with an absolutely positioned `Out of stock` pill so product descriptions keep their normal wrapping width, lightly mutes the card background, and disables the matching Buy button by removing its `href`, setting `aria-disabled="true"`, and changing the button text to `Out of stock`. The current active out-of-stock entries are `Bourbon Wood` and `Citrus Sun`.
+`soap-catalog.js` contains the shared `SOAP_PRODUCTS` data and configurable `OUT_OF_STOCK_PRODUCTS` array. Edit these to update both `products.html` and `soap-menu.html`. Matching normalizes casing and whitespace. Both pages retain prices, lightly mute sold-out cards, and show an `Out of stock` pill below the product details so it cannot overlap descriptions. In-stock cards have no availability label. The products page retains Buy and Email us actions; out-of-stock Buy actions become disabled text. The menu has no actions or links. Current out-of-stock entries are `Bourbon Wood`, `Calacatta`, and `Citrus Sun`. Home featured products remain separate static markup.
 
 There is no cart logic, no form submission logic, no checkout, no product detail routing, and no analytics in the active pages.
 
@@ -195,7 +197,7 @@ Every future AI agent working in this chat should follow these project-specific 
 - Preserve user edits already present in the worktree unless the user explicitly asks to replace them.
 - Keep the site static unless the user asks for a framework, CMS, backend, or checkout integration.
 - Update repeated shared markup consistently across all pages, especially header, nav, footer, email, favicon links, and mobile menu behavior.
-- If adding a product, update `products.html`, any relevant home featured section, image alt text, and this file's product inventory.
+- If adding a product, update `soap-catalog.js`, any relevant home featured section, image alt text, and this file's product inventory.
 - If changing stock-status behavior, preserve or update the `OUT_OF_STOCK_PRODUCTS` documentation here.
 - If changing the business email, update every `mailto:` link and visible email string across all active pages plus this file.
 - If changing location, social handles, shipping time, price, or order method, update every visible occurrence and this file.
