@@ -98,7 +98,7 @@ Current active product descriptions in the shared catalog for `products.html` an
 - Sandy Cheeks: "Salty sea spray, bright mandarin, and soft jasmine over sun-warmed sand."
 - Freshwater Rapids: "Fresh water, crisp air, and citrus for a clean, waterfall-bright bar."
 - Bay Rum: "Warm rum, citrus, jasmine, and hearty spice with a classic aftershave feel."
-- Beach Bum: "Sea spray and salt drift into jasmine, mandarin, and warm sand."
+- Beach Bum: "Juicy peach, strawberry, and honeydew with cherries, creamy vanilla, and sandalwood."
 - Bourbon Wood: "Rich bourbon, charred oak, and vanilla with cozy whiskey-barrel warmth."
 - Calacatta: "Cooling aquatic notes, soothing aloe vera, and clean green florals."
 - Citrus Sun: "Sparkling citrus and yuzu with mint, amber, and soft hinoki woods."
@@ -233,3 +233,5 @@ Harvest Cider and Mistletoe Musk are listed in stock at $10 on both catalog page
 - Both new image files are present and their catalog paths are verified.
 
 The browse-only `soap-menu.html` displays this muted note directly below "Our Soaps": "Seasonal and limited-edition soaps may also be available beyond this menu."
+
+Beach Bum uses Midwest Fragrance Company Butt Naked fragrance oil: https://midwestfragranceco.com/products/butt-naked-fragrance-oil. Its fruity vanilla/sandalwood description corrects the earlier sea-spray description. Sandy Cheeks retains the separate Beach Fragrance Oil 88 scent description.

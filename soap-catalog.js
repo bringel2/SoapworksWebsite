@@ -40,7 +40,7 @@ const SOAP_PRODUCTS = [
     "name": "Beach Bum",
     "image": "assets/soap-beach_bum.jpg",
     "alt": "Beach Bum soap",
-    "description": "Sea spray and salt drift into jasmine, mandarin, and warm sand.",
+    "description": "Juicy peach, strawberry, and honeydew with cherries, creamy vanilla, and sandalwood.",
     "price": "$10"
   },
   {
