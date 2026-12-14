@@ -125,7 +125,15 @@ const BEST_SELLER_PRODUCTS = ['Timber', 'Freshwater Rapids', 'Oat Milk & Honey']
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[character]);
 
-  grid.innerHTML = SOAP_PRODUCTS.map((product) => {
+  // Keep the shared catalog order within each group and on the products page.
+  const products = menuOnly
+    ? [
+        ...SOAP_PRODUCTS.filter((product) => bestSellers.has(normalize(product.name))),
+        ...SOAP_PRODUCTS.filter((product) => !bestSellers.has(normalize(product.name)))
+      ]
+    : SOAP_PRODUCTS;
+
+  grid.innerHTML = products.map((product) => {
     const soldOut = outOfStock.has(normalize(product.name));
     const bestSellerLabel = bestSellers.has(normalize(product.name))
       ? '<span class="absolute right-0 top-0 h-20 w-20 bg-[#c7dce5]/75 text-[#294653]" style="clip-path: polygon(0 0, 100% 0, 100% 100%);"><span class="absolute -right-5 top-5 w-24 rotate-45 whitespace-nowrap text-center text-xs font-semibold">Best Seller</span></span>'
