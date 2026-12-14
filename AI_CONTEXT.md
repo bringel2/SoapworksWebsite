@@ -235,3 +235,5 @@ Harvest Cider and Mistletoe Musk are listed in stock at $10 on both catalog page
 The browse-only `soap-menu.html` displays this muted note directly below "Our Soaps": "Seasonal and limited-edition soaps may also be available beyond this menu."
 
 Beach Bum uses Midwest Fragrance Company Butt Naked fragrance oil: https://midwestfragranceco.com/products/butt-naked-fragrance-oil. Its fruity vanilla/sandalwood description corrects the earlier sea-spray description. Sandy Cheeks retains the separate Beach Fragrance Oil 88 scent description.
+
+`BEST_SELLER_PRODUCTS` in `soap-catalog.js` controls the muted sage diagonal triangular Best Seller ribbons in the upper-right corner of product photos on both catalog pages. Current best sellers: `Timber`, `Freshwater Rapids`, and `Oat Milk & Honey`. Ribbons use a clipped 80px muted blue triangle (#c7dce5) at 75% background opacity with fully opaque rotated 12px dark blue text (#294653), centered along the diagonal using balanced top/right offsets inside the positioned image container and remain visible independently of stock status; Oat Milk & Honey displays both Best Seller and Out of stock.

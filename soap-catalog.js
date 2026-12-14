@@ -111,18 +111,25 @@ const SOAP_PRODUCTS = [
 // Add exact product names here to mark soaps out of stock on both pages.
 const OUT_OF_STOCK_PRODUCTS = ['Bourbon Wood', 'Calacatta', 'Oat Milk & Honey'];
 
+// Add exact product names here to feature best sellers on both pages.
+const BEST_SELLER_PRODUCTS = ['Timber', 'Freshwater Rapids', 'Oat Milk & Honey'];
+
 (() => {
   const grid = document.querySelector('[data-soap-catalog]');
   if (!grid) return;
   const menuOnly = grid.dataset.soapCatalog === 'menu';
   const normalize = (value) => value.trim().toLowerCase().replace(/\s+/g, ' ');
   const outOfStock = new Set(OUT_OF_STOCK_PRODUCTS.map(normalize));
+  const bestSellers = new Set(BEST_SELLER_PRODUCTS.map(normalize));
   const escape = (value) => String(value).replace(/[&<>"']/g, (character) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[character]);
 
   grid.innerHTML = SOAP_PRODUCTS.map((product) => {
     const soldOut = outOfStock.has(normalize(product.name));
+    const bestSellerLabel = bestSellers.has(normalize(product.name))
+      ? '<span class="absolute right-0 top-0 h-20 w-20 bg-[#c7dce5]/75 text-[#294653]" style="clip-path: polygon(0 0, 100% 0, 100% 100%);"><span class="absolute -right-5 top-5 w-24 rotate-45 whitespace-nowrap text-center text-xs font-semibold">Best Seller</span></span>'
+      : '';
     const stockLabel = soldOut
       ? '<p class="mt-3 inline-block rounded-full border border-amber-200 bg-amber-100 px-3 py-1 text-xs font-semibold text-black">Out of stock</p>'
       : '';
@@ -135,8 +142,9 @@ const OUT_OF_STOCK_PRODUCTS = ['Bourbon Wood', 'Calacatta', 'Oat Milk & Honey'];
       </div>`;
     return `
       <article class="rounded-2xl border border-zinc-200 p-5 hover:shadow-sm transition${soldOut ? ' bg-zinc-50' : ''}"${soldOut ? ' data-stock-status="out-of-stock"' : ''}>
-        <div class="aspect-square rounded-xl bg-zinc-50 border border-zinc-200 overflow-hidden">
+        <div class="relative aspect-square rounded-xl bg-zinc-50 border border-zinc-200 overflow-hidden">
           <img src="${escape(product.image)}" alt="${escape(product.alt)}" class="h-full w-full object-cover" />
+          ${bestSellerLabel}
         </div>
         <div class="mt-4 flex items-start justify-between gap-4">
           <div class="min-w-0">
